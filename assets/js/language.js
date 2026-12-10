@@ -1,0 +1,1 @@
+(function(){if(window.obLanguageMenus)return;window.obLanguageMenus=!0;const o=()=>document.querySelectorAll(".lang-switch[open]");document.addEventListener("click",n=>{o().forEach(e=>{e.contains(n.target)||(e.open=!1)})}),document.addEventListener("keydown",n=>{n.key==="Escape"&&o().forEach(e=>{e.open=!1,e.querySelector("summary").focus()})})})();
